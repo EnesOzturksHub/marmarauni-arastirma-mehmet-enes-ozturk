@@ -1,0 +1,62 @@
+[
+  {
+    "meslek_alani":"Yazılım",
+    "gorev":"Algoritma tasarlama",
+    "eslesen_kazanim":9,
+    "toplam_kazanim":12
+  },
+  {
+    "meslek_alani":"Yazılım",
+    "gorev":"Veritabanı yönetimi",
+    "eslesen_kazanim":7,
+    "toplam_kazanim":10
+  },
+  {
+    "meslek_alani":"Muhasebe",
+    "gorev":"Mali tablo hazırlama",
+    "eslesen_kazanim":8,
+    "toplam_kazanim":10
+  },
+  {
+    "meslek_alani":"Muhasebe",
+    "gorev":"Vergi beyannamesi",
+    "eslesen_kazanim":5,
+    "toplam_kazanim":12
+  },
+  {
+    "meslek_alani":"İnsan Kaynakları",
+    "gorev":"Personel bordrosu",
+    "eslesen_kazanim":4,
+    "toplam_kazanim":10
+  },
+  {
+    "meslek_alani":"İnsan Kaynakları",
+    "gorev":"Performans değerlendirme",
+    "eslesen_kazanim":3,
+    "toplam_kazanim":10
+  },
+  {
+    "meslek_alani":"Pazarlama",
+    "gorev":"Pazar araştırması",
+    "eslesen_kazanim":6,
+    "toplam_kazanim":10
+  },
+  {
+    "meslek_alani":"Pazarlama",
+    "gorev":"Sosyal medya yönetimi",
+    "eslesen_kazanim":2,
+    "toplam_kazanim":10
+  },
+  {
+    "meslek_alani":"Üretim",
+    "gorev":"Kalite kontrol",
+    "eslesen_kazanim":7,
+    "toplam_kazanim":10
+  },
+  {
+    "meslek_alani":"Üretim",
+    "gorev":"İş planlama",
+    "eslesen_kazanim":5,
+    "toplam_kazanim":10
+  }
+]
