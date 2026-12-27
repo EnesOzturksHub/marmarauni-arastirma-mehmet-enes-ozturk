@@ -1,34 +1,95 @@
 # Okullarda Öğrenilen Teorik Bilgilerin İş Hayatında Kullanılma Düzeyi
 
-**Ders:** Yazılım Mühendisliği Temelleri — 2026 Güz
-**Öğrenci** Mehmet Enes ÖZTÜRK
+Araştırma Yöntem ve Teknikleri dersi final projesi. Üniversite ders içerikleri ile meslek görevlerinin ne ölçüde örtüştüğünü **yalnızca açık verilerle** ölçer ve sonucu resmî istihdam göstergeleriyle karşılaştırır. Anket veya görüşme yapılmamıştır.
 
-## Proje özeti
-Bu projede okullarda öğrenilen teorik bilgilerin iş hayatında ne kadar kullanıldığı, **yüz yüze görüşme yapmadan sadece hazır veri setleriyle** incelenir. Kullanılacak veriler: anket verileri, üniversite akademik takvimleri, MEB kazanım listesi, görev ve sorumluluk analizleri, İK KPI setleri ve çalışanların üniversite bilgileri (anonimleştirilmiş)
+**Google Colab:** [Final_Analiz.ipynb](https://colab.research.google.com/github/EnesOzturksHub/marmarauni-arastirma-mehmet-enes-ozturk/blob/main/notebooks/Final_Analiz.ipynb)
 
-## Hafta 6: Veri analizi örneği (temsili veri)
-Etkinlik diyagramındaki **veri kontrolü → skor hesaplama → düzey belirleme** adımlarının küçük bir örneği `Hafta6_Ogrenci_Proje_Veri_Analizi_Dolu.ipynb` içindedir.
+## Sonuç özeti
 
-### Veri
-- **Dosya:** `proje_verisi_temsili.csv` / `.json`
-- **Kaynak:** Ekibin proje yapısını göstermek için hazırladığı **temsili** veri. Gerçek bir ölçüm veya araştırma sonucu değildir.
-- **Lisans:** Eğitim amaçlı, serbestçe kullanılabilir.
-- **İçerik:** 10 görev, 5 meslek alanı. `eslesen_kazanim` ve `toplam_kazanim` (adet), türetilen `kullanim_skoru` (%).
-- **Düzey kuralı:** Skor %50 ve üzeri ise "Yüksek", altındaysa "Düşük".
-- **Kişisel veri:** Yoktur.
+- 32 lisans programı, 655 ders, 18.838 meslek görevi incelendi.
+- Ortalama kullanım düzeyi skoru **%48,8**; aynı dersler ilgisiz mesleklerle eşleştirildiğinde **%8,7**.
+- Skor ile istihdam oranı (ρ = −0,01), iş bulma süresi (ρ = 0,07) ve kazanç grubu (ρ = −0,06) arasında **anlamlı ilişki bulunmadı**.
+- Skor, hedef mesleklerin görev sayısından etkilenir (ρ = −0,59); bölüm sıralaması temkinli okunmalıdır.
 
-### Sonuç özeti
-- Toplam eşleşen kazanım: **56 adet**, ortalama kullanım skoru: **%53,67**
-- 10 görevin **6'sı Yüksek, 4'ü Düşük** düzeydedir.
-- En yüksek alan: Yazılım (%72,5), en düşük alan: İnsan Kaynakları (%35)
-- Sınıf etkinliği: Sosyal medya yönetimi görevinin eşleşen kazanımı 2 → 6 yapıldığında toplam 60 adet, ortalama %57,67 oldu.
-- Sınırlılık: 10 satırlık temsili veri, genelleme yapılamaz. Grafik neden-sonuç kanıtı değildir.
+![Bölüm skorları](sonuc/skorlar.png)
+![İstihdam göstergeleriyle ilişki](sonuc/sacilim.png)
 
-### Dosyalar
-- `Hafta6_Ogrenci_Proje_Veri_Analizi_Dolu.ipynb` — çalışan analiz defteri
-- `proje_verisi_temsili.csv`, `proje_verisi_temsili.json` — veri
-- `sonuc/` — grafikler (`.png`) ve çıktı tabloları (`.csv`)
-- `docs/diagrams/` — UML diyagramları (**kendi PNG ve `.puml` dosyalarınızı buraya koyun**)
+## Kurulum ve çalıştırma
 
-### Çalıştırma
-Notebook'u Google Colab'da açın, `proje_verisi_temsili.csv` ve `.json` dosyalarını Dosyalar panelinden yükleyin, hücreleri sırayla çalıştırın.
+Python 3.10 veya üzeri gerekir.
+
+```bash
+git clone https://github.com/EnesOzturksHub/marmarauni-arastirma-mehmet-enes-ozturk.git
+cd marmarauni-arastirma-mehmet-enes-ozturk
+pip install -r requirements.txt
+pip install -e .
+python -m kazanim_gorev --veri data --cikti sonuc
+```
+
+| Seçenek | Anlamı | Varsayılan |
+|---|---|---|
+| `--veri` | CSV dosyalarının klasörü | `data` |
+| `--cikti` | Tablo ve grafiklerin yazılacağı klasör | `sonuc` |
+| `--guven` | Eşleşme güven düzeyi (0-1) | `0.95` |
+
+Sağlamlık kontrolleri: `python araclar/saglamlik.py`
+
+**Colab:** `notebooks/Final_Analiz.ipynb` dosyasını Colab'da açın, *Tümünü çalıştır* deyin.
+
+### Örnek çıktı
+
+![Komut satırı çıktısı](docs/ekran_cli.png)
+
+## Testler
+
+```bash
+python -m pytest -v --cov=kazanim_gorev --cov-branch
+python -m pytest -m kara_kutu      # yalnızca bir grup: birim, entegrasyon, sistem, kara_kutu
+```
+
+38 test (18 birim, 6 entegrasyon, 12 kara kutu, 2 sistem) geçmektedir; kod kapsamı %99'dur.
+
+![PyTest çıktısı](docs/ekran_pytest.png)
+
+## Yöntem
+
+1. Ders ve görev metinleri köklerine ayrılır, TF-IDF ile ağırlıklandırılır.
+2. Her ders, bölümün hedef mesleklerindeki en benzer görevle eşleştirilir (kosinüs benzerliği).
+3. Benzerlik, aynı sayıda rastgele görevden beklenen en yüksek benzerliğin %95'lik sınırını aşarsa ders *eşleşti* sayılır.
+4. Skor = eşleşen ders / toplam ders × 100. 50 ve üzeri *Yüksek*, altı *Düşük*.
+5. Skor, Spearman korelasyonu ile istihdam göstergeleriyle karşılaştırılır.
+
+## Veri kaynakları (erişim: 27.12.2026)
+
+| Dosya | Kaynak | Kullanım koşulu |
+|---|---|---|
+| `kazanimlar.csv` | [ODTÜ Akademik Katalog](https://catalog.metu.edu.tr/) | Hakları saklı; metin değil, sıralanmış kök listesi paylaşılır |
+| `gorevler.csv` | [O\*NET 31.1](https://www.onetcenter.org/database.html) | CC BY 4.0 |
+| `program_meslek.csv` | [NCES CIP 2020-SOC 2018](https://nces.ed.gov/ipeds/cipcode/) | Kamu malı |
+| `istihdam.csv` | TÜİK Yükseköğretim İstihdam Göstergeleri 2025, [yeniden yayım](https://hangibolum.org/istihdam) | Kaynak gösterilerek |
+
+This project includes information from the O\*NET 31.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. The information has been modified. USDOL/ETA has not approved, endorsed, or tested these modifications.
+
+## UML diyagramları
+
+Kaynak (`.puml`) dosyaları `docs/diagrams` klasöründedir.
+
+![Kullanım durumu](docs/diagrams/01-use-case-diagram.png)
+![Etkinlik](docs/diagrams/02-activity-diagram.png)
+![Sınıf](docs/diagrams/03-class-diagram.png)
+
+## Dosya yapısı
+
+```
+src/kazanim_gorev/   metin, modeller, eslestirici, analiz, rapor modülleri
+tests/               PyTest testleri
+data/                İşlenmiş veri setleri
+notebooks/           Google Colab not defteri
+araclar/             Veri hazırlama ve sağlamlık betikleri
+sonuc/               Örnek çıktılar
+docs/                UML diyagramları ve ekran görüntüleri
+```
+
+## Kullanılan kütüphaneler
+
+pandas, NumPy, scikit-learn, SciPy, Matplotlib, NLTK, pytest, pytest-cov

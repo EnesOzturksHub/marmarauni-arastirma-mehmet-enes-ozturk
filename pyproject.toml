@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kazanim-gorev"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["pandas", "numpy", "scikit-learn", "scipy", "matplotlib", "nltk"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+    "birim: birim testleri",
+    "entegrasyon: entegrasyon testleri",
+    "sistem: uçtan uca sistem testleri",
+    "kara_kutu: girdi-çıktı davranışına dayalı testler",
+    "beyaz_kutu: kod dallarına dayalı testler",
+]

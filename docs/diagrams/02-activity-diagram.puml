@@ -1,0 +1,32 @@
+@startuml
+skinparam shadowing false
+skinparam defaultFontSize 14
+start
+:CSV veri setlerini oku;
+if (Dosya ve sütunlar geçerli mi?) then (hayır)
+  :Hata iletisi göster;
+  stop
+else (evet)
+endif
+:Eksik ve tekrar eden kayıtları temizle;
+:Metinleri köklerine ayır;
+:TF-IDF ve kosinüs benzerliğini hesapla;
+while (İşlenmemiş kazanım var mı?) is (evet)
+  :Hedef mesleklerdeki en benzer görevi bul;
+  :Derse özgü şans eşiğini hesapla;
+  if (Benzerlik > eşik mi?) then (evet)
+    :Kazanımı "eşleşti" say;
+  else (hayır)
+    :Kazanımı "eşleşmedi" say;
+  endif
+endwhile (hayır)
+:Bölüm skorunu hesapla;
+if (Skor 50 veya üzeri mi?) then (evet)
+  :Düzey: Yüksek;
+else (hayır)
+  :Düzey: Düşük;
+endif
+:Spearman korelasyonu ile\nistihdam göstergeleriyle karşılaştır;
+:Tablo ve grafikleri kaydet;
+stop
+@enduml

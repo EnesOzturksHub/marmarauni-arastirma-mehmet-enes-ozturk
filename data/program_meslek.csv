@@ -1,0 +1,111 @@
+program,cip,soc,soc_adi
+Mimarlık,04.0201,17-1011,"Architects, Except Landscape and Naval"
+Şehir ve bölge planlama,04.0301,19-3051,Urban and Regional Planners
+Endüstriyel tasarım,50.0404,27-1021,Commercial and Industrial Designers
+Endüstriyel tasarım,50.0404,27-1024,Graphic Designers
+Fizik,40.0801,19-2012,Physicists
+Fizik,40.0801,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+Sosyoloji,45.1101,19-3041,Sociologists
+Sosyoloji,45.1101,19-4061,Social Science Research Assistants
+Psikoloji,42.0101,19-3032,Industrial-Organizational Psychologists
+Psikoloji,42.0101,19-3033,Clinical and Counseling Psychologists
+Psikoloji,42.0101,19-4061,Social Science Research Assistants
+Kimya,40.0501,19-2031,Chemists
+Kimya,40.0501,19-4013,Food Science Technicians
+Kimya,40.0501,19-4031,Chemical Technicians
+Kimya,40.0501,19-4092,Forensic Science Technicians
+Kimya,40.0501,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+Matematik,27.0101,15-2021,Mathematicians
+Matematik,27.0101,15-2041,Statisticians
+Matematik,27.0101,15-2051,Data Scientists
+Matematik,27.0101,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+Biyoloji,26.0101,19-4012,Agricultural Technicians
+Biyoloji,26.0101,19-4013,Food Science Technicians
+Biyoloji,26.0101,19-4021,Biological Technicians
+Biyoloji,26.0101,19-4092,Forensic Science Technicians
+Biyoloji,26.0101,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+Tarih,54.0101,19-3093,Historians
+Tarih,54.0101,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+Tarih,54.0101,39-7011,Tour Guides and Escorts
+İstatistik,27.0501,15-2011,Actuaries
+İstatistik,27.0501,15-2041,Statisticians
+İstatistik,27.0501,15-2051,Data Scientists
+İstatistik,27.0501,19-3022,Survey Researchers
+Siyaset bilimi ve kamu yönetimi,44.0401,11-1011,Chief Executives
+Siyaset bilimi ve kamu yönetimi,44.0401,11-1021,General and Operations Managers
+Siyaset bilimi ve kamu yönetimi,44.0401,11-1031,Legislators
+Siyaset bilimi ve kamu yönetimi,44.0401,11-3071,"Transportation, Storage, and Distribution Managers"
+Siyaset bilimi ve kamu yönetimi,44.0401,11-9131,Postmasters and Mail Superintendents
+Siyaset bilimi ve kamu yönetimi,44.0401,11-9151,Social and Community Service Managers
+Siyaset bilimi ve kamu yönetimi,45.1001,19-3094,Political Scientists
+Siyaset bilimi ve kamu yönetimi,45.1001,19-4061,Social Science Research Assistants
+Siyaset bilimi ve kamu yönetimi,45.1001,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+İktisat,45.0601,19-3011,Economists
+İktisat,45.0601,19-3022,Survey Researchers
+İktisat,45.0601,19-4061,Social Science Research Assistants
+İktisat,45.0601,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+İşletme,52.0201,11-1011,Chief Executives
+İşletme,52.0201,11-1021,General and Operations Managers
+İşletme,52.0201,11-2022,Sales Managers
+İşletme,52.0201,11-3012,Administrative Services Managers
+İşletme,52.0201,11-3013,Facilities Managers
+İşletme,52.0201,11-3051,Industrial Production Managers
+İşletme,52.0201,11-3071,"Transportation, Storage, and Distribution Managers"
+İşletme,52.0201,11-3111,Compensation and Benefits Managers
+İşletme,52.0201,11-3121,Human Resources Managers
+İşletme,52.0201,11-3131,Training and Development Managers
+İşletme,52.0201,11-9021,Construction Managers
+İşletme,52.0201,11-9072,"Entertainment and Recreation Managers, Except Gambling"
+İşletme,52.0201,11-9151,Social and Community Service Managers
+İşletme,52.0201,13-1051,Cost Estimators
+İşletme,52.0201,13-1071,Human Resources Specialists
+İşletme,52.0201,13-1081,Logisticians
+İşletme,52.0201,13-1082,Project Management Specialists
+İşletme,52.0201,13-1111,Management Analysts
+İşletme,52.0201,13-1141,"Compensation, Benefits, and Job Analysis Specialists"
+Uluslararası ilişkiler,45.0901,19-3094,Political Scientists
+Okul öncesi öğretmenliği,13.1210,25-2011,"Preschool Teachers, Except Special Education"
+Okul öncesi öğretmenliği,13.1210,25-2012,"Kindergarten Teachers, Except Special Education"
+Okul öncesi öğretmenliği,13.1210,25-2021,"Elementary School Teachers, Except Special Education"
+Okul öncesi öğretmenliği,13.1210,25-9042,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education"
+Okul öncesi öğretmenliği,13.1210,25-9043,"Teaching Assistants, Special Education"
+Bilgisayar ve öğretim teknolojileri öğretmenliği,13.0501,13-1151,Training and Development Specialists
+Bilgisayar ve öğretim teknolojileri öğretmenliği,13.0501,25-4022,Librarians and Media Collections Specialists
+Bilgisayar ve öğretim teknolojileri öğretmenliği,13.0501,25-9031,Instructional Coordinators
+Bilgisayar ve öğretim teknolojileri öğretmenliği,13.1321,25-2022,"Middle School Teachers, Except Special and Career/Technical Education"
+Bilgisayar ve öğretim teknolojileri öğretmenliği,13.1321,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+İngilizce öğretmenliği,13.1401,25-2011,"Preschool Teachers, Except Special Education"
+İngilizce öğretmenliği,13.1401,25-2012,"Kindergarten Teachers, Except Special Education"
+İngilizce öğretmenliği,13.1401,25-2021,"Elementary School Teachers, Except Special Education"
+İngilizce öğretmenliği,13.1401,25-2022,"Middle School Teachers, Except Special and Career/Technical Education"
+İngilizce öğretmenliği,13.1401,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+İngilizce öğretmenliği,13.1401,25-3011,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors"
+Beden eğitimi ve spor öğretmenliği,13.1314,25-2022,"Middle School Teachers, Except Special and Career/Technical Education"
+Beden eğitimi ve spor öğretmenliği,13.1314,25-2031,"Secondary School Teachers, Except Special and Career/Technical Education"
+Beden eğitimi ve spor öğretmenliği,13.1314,27-2022,Coaches and Scouts
+Beden eğitimi ve spor öğretmenliği,13.1314,39-9031,Exercise Trainers and Group Fitness Instructors
+Çevre mühendisliği,14.1401,17-2081,Environmental Engineers
+Çevre mühendisliği,14.1401,17-2111,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors"
+İnşaat mühendisliği,14.0801,17-2051,Civil Engineers
+Kimya mühendisliği,14.0701,17-2041,Chemical Engineers
+Jeoloji mühendisliği,14.3901,17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers"
+Maden mühendisliği,14.2101,17-2151,"Mining and Geological Engineers, Including Mining Safety Engineers"
+Petrol ve doğalgaz mühendisliği,14.2501,17-2171,Petroleum Engineers
+Elektrik-elektronik mühendisliği,14.1001,17-2011,Aerospace Engineers
+Elektrik-elektronik mühendisliği,14.1001,17-2061,Computer Hardware Engineers
+Elektrik-elektronik mühendisliği,14.1001,17-2071,Electrical Engineers
+Elektrik-elektronik mühendisliği,14.1001,17-2072,"Electronics Engineers, Except Computer"
+Endüstri mühendisliği,14.3501,17-2112,Industrial Engineers
+Makine mühendisliği,14.1901,13-1051,Cost Estimators
+Makine mühendisliği,14.1901,17-2011,Aerospace Engineers
+Makine mühendisliği,14.1901,17-2141,Mechanical Engineers
+Metalurji ve malzeme mühendisliği,14.1801,13-1051,Cost Estimators
+Metalurji ve malzeme mühendisliği,14.1801,17-2131,Materials Engineers
+Bilgisayar mühendisliği,14.0901,15-1241,Computer Network Architects
+Bilgisayar mühendisliği,14.0901,15-1243,Database Architects
+Bilgisayar mühendisliği,14.0901,15-1252,Software Developers
+Bilgisayar mühendisliği,14.0901,15-1253,Software Quality Assurance Analysts and Testers
+Bilgisayar mühendisliği,14.0901,17-2061,Computer Hardware Engineers
+Havacılık ve uzay mühendisliği,14.0201,17-2011,Aerospace Engineers
+Gıda mühendisliği,01.1001,19-1012,Food Scientists and Technologists
+Gıda mühendisliği,01.1001,19-4013,Food Science Technicians

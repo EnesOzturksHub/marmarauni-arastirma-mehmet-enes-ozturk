@@ -1,0 +1,64 @@
+@startuml
+!pragma layout smetana
+skinparam shadowing false
+skinparam defaultFontSize 14
+skinparam classAttributeIconSize 0
+hide circle
+class VeriSeti {
+  +ad : str
+  +kaynak : str
+  +lisans : str
+  +erisim_tarihi : str
+  +dosya : str
+  +zorunlu_sutunlar : tuple
+  +anahtar : tuple
+  +ice_aktar(dizin) : DataFrame
+  +kontrol_et(tablo) : list
+  +temizle(tablo) : DataFrame
+}
+class MetinEslestirici {
+  +guven : float
+  +benzerlik : ndarray
+  +egit(kazanimlar, gorevler)
+  +eslestir(sira, hedef_soclar) : Eslestirme
+}
+class Kazanim {
+  +kod : str
+  +ad : str
+  +program : str
+  +kokler : tuple
+}
+class Gorev {
+  +kimlik : str
+  +soc : str
+  +meslek : str
+  +tanim : str
+}
+class Eslestirme {
+  +benzerlik : float
+  +esik : float
+  +eslesti : bool
+}
+class AnalizSonucu {
+  +program : str
+  +istihdam_orani : float
+  +is_bulma_ay : float
+  +kazanc_grubu : float
+  +duzey : str
+  +skor_hesapla() : float
+}
+class Rapor {
+  +baslik : str
+  +tablo : DataFrame
+  +olustur(dizin) : list
+}
+class VeriHatasi
+Rapor "1" o-- "1..*" AnalizSonucu
+AnalizSonucu "1" o-- "1..*" Eslestirme
+Eslestirme "*" --> "1" Kazanim
+Eslestirme "*" --> "1" Gorev
+MetinEslestirici ..> Eslestirme : üretir
+VeriSeti ..> VeriHatasi : fırlatır
+VeriSeti ..> Kazanim : okunur
+VeriSeti ..> Gorev : okunur
+@enduml
